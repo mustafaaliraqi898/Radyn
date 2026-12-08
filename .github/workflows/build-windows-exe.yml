@@ -4,13 +4,6 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - 'src/**'
-      - 'index.html'
-      - 'package.json'
-      - 'vite.config.ts'
-      - 'electron/**'
-      - '.github/workflows/build-windows-exe.yml'
 
 permissions:
   contents: read
